@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Beimnet! 👋
 
-<!--
-**ada142/ada142** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student at Addis Ababa Science and Technology University (AASTU), interested in building useful projects and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 About Me
+
+- 🎓 Software Engineering student at AASTU
+- 💻 Currently learning C++ and programming fundamentals
+- 🌐 Exploring web development with HTML and CSS
+- 🎨 Interested in UI/UX design
+- ☁️ Exploring cloud computing and AWS
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** C++, HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+- **Design:** Canva, UI/UX
+
+### 📌 Projects
+
+- **Student To-Do List:** A C++ console application for managing tasks.
+- **Cafeteria Monitoring System:** A university project focused on tracking meal attendance and reducing food waste.
+
+### 🤝 Connect With Me
+
+- 📧 Email: [beimnetakale123@gmail.com](mailto\:beimnetakale123@gmail.com)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/beimnetakale/)
+- 🐙 GitHub: [@ada142](https://github.com/ada142)
+
+---
+
+
